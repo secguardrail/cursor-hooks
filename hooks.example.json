@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeShellExecution": [
+      {
+        "command": "sh .cursor/hooks/secguardrail.sh",
+        "timeout": 10,
+        "failClosed": true
+      }
+    ],
+    "beforeMCPExecution": [
+      {
+        "command": "sh .cursor/hooks/secguardrail.sh",
+        "timeout": 10,
+        "failClosed": true
+      }
+    ],
+    "beforeReadFile": [
+      {
+        "command": "sh .cursor/hooks/secguardrail.sh",
+        "timeout": 10,
+        "failClosed": false
+      }
+    ],
+    "preToolUse": [
+      {
+        "command": "sh .cursor/hooks/secguardrail.sh",
+        "timeout": 10,
+        "failClosed": true,
+        "matcher": "^(Write|Delete)$"
+      }
+    ],
+    "beforeSubmitPrompt": [
+      {
+        "command": "sh .cursor/hooks/secguardrail.sh",
+        "timeout": 10,
+        "failClosed": false
+      }
+    ],
+    "afterFileEdit": [
+      {
+        "command": "sh .cursor/hooks/secguardrail.sh",
+        "timeout": 10,
+        "failClosed": false
+      }
+    ],
+    "postToolUse": [
+      {
+        "command": "sh .cursor/hooks/secguardrail.sh",
+        "timeout": 10,
+        "failClosed": false
+      }
+    ],
+    "afterMCPExecution": [
+      {
+        "command": "sh .cursor/hooks/secguardrail.sh",
+        "timeout": 10,
+        "failClosed": false
+      }
+    ],
+    "afterShellExecution": [
+      {
+        "command": "sh .cursor/hooks/secguardrail.sh",
+        "timeout": 10,
+        "failClosed": false
+      }
+    ],
+    "stop": [
+      {
+        "command": "sh .cursor/hooks/secguardrail.sh",
+        "timeout": 10,
+        "failClosed": false
+      }
+    ],
+    "sessionStart": [
+      {
+        "command": "sh .cursor/hooks/secguardrail.sh",
+        "timeout": 10,
+        "failClosed": false
+      }
+    ],
+    "sessionEnd": [
+      {
+        "command": "sh .cursor/hooks/secguardrail.sh",
+        "timeout": 10,
+        "failClosed": false
+      }
+    ]
+  }
+}
