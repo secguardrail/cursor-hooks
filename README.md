@@ -22,7 +22,7 @@ The script calls `https://secguardrail.com/api/hooks/cursor`. Read it before you
 
 ## Install
 
-1. Create a workspace at [secguardrail.com/signup](https://secguardrail.com/signup?utm_source=github&utm_medium=repo&utm_campaign=cursor-hooks) (Free plan: 1 developer).
+1. Request access at [secguardrail.com/signup](https://secguardrail.com/signup?utm_source=github&utm_medium=repo&utm_campaign=cursor-hooks) to get a workspace.
 2. In the dashboard, **Integrations → Cursor**, choose your OS and **Add Agent**. Copy the key.
 3. Set `SECGUARDRAIL_HOOK_KEY` to the key in your environment.
 4. Download, verify, then install (never pipe a download straight into a shell):
